@@ -46,4 +46,4 @@ Open the `index.html` file in your browser to play the game.
 1. Clone the repository:
 
 ```bash
-# git clone https://github.com/your-username/simon-says-game.git
+https://github.com/Darshan-k3024/simons-say-game.git
